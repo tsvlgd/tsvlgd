@@ -14,11 +14,11 @@
   <summary><b>🔄 GitHub Timeline</b></summary><br>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#10](https://github.com/tsvlgd/sleek-portfolio/pull/10) in [tsvlgd/sleek-portfolio](https://github.com/tsvlgd/sleek-portfolio)
-2. 💪 Opened PR [#10](https://github.com/tsvlgd/sleek-portfolio/pull/10) in [tsvlgd/sleek-portfolio](https://github.com/tsvlgd/sleek-portfolio)
-3. 🎉 Merged PR [#9](https://github.com/tsvlgd/sleek-portfolio/pull/9) in [tsvlgd/sleek-portfolio](https://github.com/tsvlgd/sleek-portfolio)
-4. 💪 Opened PR [#9](https://github.com/tsvlgd/sleek-portfolio/pull/9) in [tsvlgd/sleek-portfolio](https://github.com/tsvlgd/sleek-portfolio)
-5. 🎉 Merged PR [#8](https://github.com/tsvlgd/sleek-portfolio/pull/8) in [tsvlgd/sleek-portfolio](https://github.com/tsvlgd/sleek-portfolio)
+1. 🎉 Merged PR [#13](https://github.com/tsvlgd/sleek-portfolio/pull/13) in [tsvlgd/sleek-portfolio](https://github.com/tsvlgd/sleek-portfolio)
+2. 💪 Opened PR [#13](https://github.com/tsvlgd/sleek-portfolio/pull/13) in [tsvlgd/sleek-portfolio](https://github.com/tsvlgd/sleek-portfolio)
+3. 🎉 Merged PR [#12](https://github.com/tsvlgd/sleek-portfolio/pull/12) in [tsvlgd/sleek-portfolio](https://github.com/tsvlgd/sleek-portfolio)
+4. 💪 Opened PR [#12](https://github.com/tsvlgd/sleek-portfolio/pull/12) in [tsvlgd/sleek-portfolio](https://github.com/tsvlgd/sleek-portfolio)
+5. 🎉 Merged PR [#11](https://github.com/tsvlgd/sleek-portfolio/pull/11) in [tsvlgd/sleek-portfolio](https://github.com/tsvlgd/sleek-portfolio)
 <!--END_SECTION:activity-->
 
 </details>
